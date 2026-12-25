@@ -29,5 +29,4 @@ We may update these Terms of Service when necessary.
 ## 8. Contact
 For questions about these terms, contact:
 
-[Your support email]
-
+[j62707522@gmail.com]

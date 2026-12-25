@@ -36,4 +36,4 @@ We may update this Privacy Policy when necessary.
 ## 10. Contact
 For privacy questions, contact:
 
-[Your support email]
+[j62707522@gmail.com]
