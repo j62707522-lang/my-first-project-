@@ -1,17 +1,24 @@
-# repost_cleaner
+# Repost Cleaner
 
-A new Flutter project.
+Repost Cleaner is a Flutter application project designed to help users
+manage their TikTok reposts.
 
-## Getting Started
+## Project Status
 
-This project is a starting point for a Flutter application.
+Currently under development.
 
-A few resources to get you started if this is your first Flutter project:
+## Features
+- Repost management dashboard
+- User-friendly interface
+- Future TikTok integration
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Legal
+- Terms of Service: TERMS_OF_SERVICE.md
+- Privacy Policy: PRIVACY_POLICY.md
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Technology
+- Flutter
+- Dart
+
+## Disclaimer
+Repost Cleaner is an independent project and is not affiliated with TikTok.
